@@ -434,9 +434,9 @@
 
         layer_5 {
             bindings = <
-             &none   &msc SCRL_RIGHT    &mmv MOVE_Y(-2000)  &msc SCRL_UP       &none        &none   &none                     &none   &none  &none  &none  &mkp MB1
+             &none   &msc MOVE_X(30)     &mmv MOVE_Y(-2000)  &msc MOVE_Y(30)        &none        &none   &none                     &none   &none  &none  &none  &mkp MB1
                 &none   &mmv MOVE_X(-2000) &mmv MOVE_Y(2000)   &mmv MOVE_X(2000)  &none  &none          &none        &none   &none  &none  &none  &none
-                &trans  &msc SCRL_LEFT     &trans              &msc SCRL_DOWN     &trans &none          &none        &none   &none  &none  &none  &none
+                &trans  &msc MOVE_X(-30)      &trans              &msc MOVE_Y(-30)     &trans &none          &none        &none   &none  &none  &none  &none
                 &trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans                              &trans
             >;
             sensor-bindings = <&encoder_backlight>;
